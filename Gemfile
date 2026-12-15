@@ -92,7 +92,7 @@ gem 'schoolie', '0.1.3'
 
 gem 'prawn'
 # SAML
-gem 'omniauth-saml', '2.1.0'
+gem 'omniauth-saml', '~> 2.1.0'
 gem 'omniauth-rails_csrf_protection'
 
 gem 'blacklight_range_limit'
