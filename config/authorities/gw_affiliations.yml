@@ -32,6 +32,9 @@ terms:
   - id: Applied Social Psychology
     term: Applied Social Psychology
     active: true
+  - id: Artificial Intelligence and Machine Learning
+    term: Artificial Intelligence and Machine Learning
+    active: true
   - id: Art Therapy
     term: Art Therapy
     active: true
@@ -232,6 +235,9 @@ terms:
     active: true
   - id: Cybersecurity, Strategy, and Information Management
     term: Cybersecurity, Strategy, and Information Management
+    active: true
+  - id: Cybersecurity Analytics
+    term: Cybersecurity Analytics
     active: true
   - id: Dean Dinwoodey Center for Intellectual Property Studies
     term: Dean Dinwoodey Center for Intellectual Property Studies
